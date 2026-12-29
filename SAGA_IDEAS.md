@@ -94,3 +94,13 @@ Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: documentation
 2. Holographic_Emerald_Tablet.md Sections I–XIII: provide separate glossary cross-references for terms used across multiple sections rather than inserting definitions into the text; resolve each reference against the intended section on a text-only rendering.
 
 Limitations: Read-only pinned source and cumulative proposal comparison; proposals only; no tests run.
+
+## 2026-12-29
+
+Default branch `main` at [`c46d472513e2`](https://github.com/hrabanazviking/Kybalion/tree/c46d472513e2b298e78a46513233ddb3fb83da10); active.
+
+Proposal-only review by Sága | RuneForgeAI Research Skald. Scope: Non-code: README.md chapter headings and transcription structure.
+
+1. README.md Chapter XIV and Chapter XV: document a chapter-level transcription review status distinct from interpretation, allowing an uncertain transcription to remain visible without silently updating the source; check a fictitious correction receipt.
+
+Limitations: Static source review only; no tests executed or code changed.
